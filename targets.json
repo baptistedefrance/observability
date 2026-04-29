@@ -1,0 +1,11 @@
+[
+  {
+    "targets": [
+      "localhost:9090",
+      "host.docker.internal:9100"
+    ],
+    "labels": {
+      "environment": "lab"
+    }
+  }
+]
